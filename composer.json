@@ -1,0 +1,20 @@
+{
+    "name": "swissup/module-enhanced-grid",
+    "description": "Enhanced grid functionality for Magento 2 backend",
+    "type": "magento2-module",
+    "license": "proprietary",
+    "require": {
+        "php": "^7.4|^8.0|^8.1|^8.2|^8.3",
+        "magento/framework": "*",
+        "magento/module-cms": "*",
+        "magento/module-backend": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Swissup\\EnhancedGrid\\": ""
+        }
+    }
+}
